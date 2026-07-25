@@ -1,7 +1,11 @@
+/***********************************************
+矩阵加法
+***********************************************/
+
 #include <stdio.h>
 #include "../tools/common.cuh"
 
-__global__ void add FromGPU(float *A, float *B, float *C, const int N)
+__global__ void addFromGPU(float *A, float *B, float *C, const int N)
 {
    const int bid = blockIdx.x;
    const int tid = threadIdx.x;
@@ -48,7 +52,7 @@ int main(void)
 
     //（2）分配设备内存，并初始化
     float *fpDev_A, *fpDev_B, *fpDev_C;
-    cudaMalloc((void **)&fpDev_A, stByteCount);
+    cudaMalloc((void **)&fpDev_A, stByteCount);   //该函数要求传入的指针是双指针，所以要加上&符号
     cudaMalloc((void **)&fpDev_B, stByteCount);
     cudaMalloc((void **)&fpDev_C, stByteCount);
     if(fpDev_A != NULL && fpDev_B != NULL && fpDev_C != NULL)
