@@ -1,0 +1,3 @@
+/home/zqb/CUDA_Learn/11_queryInfo/build/CMakeFiles/queryInfo.dir
+/home/zqb/CUDA_Learn/11_queryInfo/build/CMakeFiles/edit_cache.dir
+/home/zqb/CUDA_Learn/11_queryInfo/build/CMakeFiles/rebuild_cache.dir
