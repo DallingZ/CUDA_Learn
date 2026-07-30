@@ -1,0 +1,8 @@
+[
+{
+  "directory": "/home/zqb/CUDA_Learn/07_global_memory/build",
+  "command": "/usr/local/cuda-12.8/bin/nvcc -forward-unknown-to-host-compiler  --options-file CMakeFiles/global_memory.dir/includes_CUDA.rsp -std=c++14 \"--generate-code=arch=compute_52,code=[compute_52,sm_52]\" -x cu -c /home/zqb/CUDA_Learn/07_global_memory/global_memory.cu -o CMakeFiles/global_memory.dir/global_memory.cu.o",
+  "file": "/home/zqb/CUDA_Learn/07_global_memory/global_memory.cu",
+  "output": "CMakeFiles/global_memory.dir/global_memory.cu.o"
+}
+]

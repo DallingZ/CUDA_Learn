@@ -1,0 +1,8 @@
+[
+{
+  "directory": "/home/zqb/CUDA_Learn/08_shared_memory/build",
+  "command": "/usr/local/cuda-12.8/bin/nvcc -forward-unknown-to-host-compiler  --options-file CMakeFiles/dynamic_shared_memory.dir/includes_CUDA.rsp -std=c++14 \"--generate-code=arch=compute_52,code=[compute_52,sm_52]\" -x cu -c /home/zqb/CUDA_Learn/08_shared_memory/dynamic_shared_memory.cu -o CMakeFiles/dynamic_shared_memory.dir/dynamic_shared_memory.cu.o",
+  "file": "/home/zqb/CUDA_Learn/08_shared_memory/dynamic_shared_memory.cu",
+  "output": "CMakeFiles/dynamic_shared_memory.dir/dynamic_shared_memory.cu.o"
+}
+]

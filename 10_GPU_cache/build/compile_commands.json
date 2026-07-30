@@ -1,0 +1,8 @@
+[
+{
+  "directory": "/home/zqb/CUDA_Learn/10_GPU_cache/build",
+  "command": "/usr/local/cuda-12.8/bin/nvcc -forward-unknown-to-host-compiler  --options-file CMakeFiles/GPU_cache.dir/includes_CUDA.rsp -std=c++14 \"--generate-code=arch=compute_52,code=[compute_52,sm_52]\" -x cu -c /home/zqb/CUDA_Learn/10_GPU_cache/GPU_cache.cu -o CMakeFiles/GPU_cache.dir/GPU_cache.cu.o",
+  "file": "/home/zqb/CUDA_Learn/10_GPU_cache/GPU_cache.cu",
+  "output": "CMakeFiles/GPU_cache.dir/GPU_cache.cu.o"
+}
+]

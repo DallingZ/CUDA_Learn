@@ -1,0 +1,8 @@
+[
+{
+  "directory": "/home/zqb/CUDA_Learn/09_constant_memory/build",
+  "command": "/usr/local/cuda-12.8/bin/nvcc -forward-unknown-to-host-compiler  --options-file CMakeFiles/constant_memory.dir/includes_CUDA.rsp -std=c++14 \"--generate-code=arch=compute_52,code=[compute_52,sm_52]\" -x cu -c /home/zqb/CUDA_Learn/09_constant_memory/constant_memory.cu -o CMakeFiles/constant_memory.dir/constant_memory.cu.o",
+  "file": "/home/zqb/CUDA_Learn/09_constant_memory/constant_memory.cu",
+  "output": "CMakeFiles/constant_memory.dir/constant_memory.cu.o"
+}
+]
